@@ -1,6 +1,6 @@
 module github.com/open-policy-agent/opa
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/OneOfOne/xxhash v1.2.8
@@ -43,7 +43,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.28.0
 	go.uber.org/automaxprocs v1.6.0
 	golang.org/x/net v0.29.0
-	golang.org/x/time v0.6.0
+	golang.org/x/time v0.15.0
 	google.golang.org/grpc v1.67.0
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
 	gopkg.in/yaml.v2 v2.4.0
